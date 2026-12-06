@@ -12,12 +12,11 @@ Coursework and projects completed as part of the IBM Data Science Professional C
 - [X] Course 4: Python for Data Science, AI & Development
 - [X] Course 5: Python Project for Data Science
 - [X] Course 6: Databases and SQL for Data Science with Python
-- [ ] Course 7: Data Analysis with Python
-- [ ] Course 8: Data Visualization with Python
-- [ ] Course 9: Machine Learning with Python
-- [ ] Course 10: Applied Data Science Capstone
-- [ ] Course 11: Generative AI: Elevate Your Data Science Career
-- [ ] Course 12: Data Scientist Career Guide and Interview Preparation
+- [X] Course 7: Data Analysis with Python
+- [X] Course 9: Machine Learning with Python
+- [X] Course 10: Applied Data Science Capstone
+- [X] Course 11: Generative AI: Elevate Your Data Science Career
+- [X] Course 12: Data Scientist Career Guide and Interview Preparation
 
 ## Repository Structure
 
